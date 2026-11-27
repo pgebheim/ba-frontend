@@ -32,7 +32,7 @@ export const SOURCES: SourceItem[] = [
   {
     name: "DSP",
     icon: <FadersIcon weight={ICON_WEIGHT} size={ICON_LG} />,
-    alias: "settings/dsp",
+    alias: "dsp",
   },
   {
     name: "Library",
@@ -72,6 +72,6 @@ export const SOURCES: SourceItem[] = [
   {
     name: "Settings",
     icon: <GearIcon weight={ICON_WEIGHT} size={ICON_LG} />,
-    alias: "settings",
+    alias: "config",
   },
 ];
