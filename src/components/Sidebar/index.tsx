@@ -2,7 +2,7 @@ import useSourceNav, { SOURCES } from "@/hooks/useSourceNav";
 
 /**
  * Desktop sidebar: vertical source navigation, shown on lg+ screens.
- * Mobile keeps the touch-optimised horizontal swiper on the Start view.
+ * Mobile keeps the source grid on the Start view.
  */
 const Sidebar = () => {
   const { onSelect, activeUri } = useSourceNav();

@@ -273,10 +273,6 @@
   }
 }
 
-.swiper-pagination-bullet-active {
-  background-color: var(--primary) !important;
-}
-
 /* Progress Bar  */
 [data-slot="slider-thumb"],
 [data-slot="slider-thumb"]:hover {
