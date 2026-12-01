@@ -68,6 +68,7 @@ const App = () => {
                 <Route path="/spotify" element={<Start />} />
                 <Route path="/usbdac" element={<Start />} />
                 <Route path="/shairportsync" element={<Start />} />
+                <Route path="/dlna" element={<Start />} />
                 <Route path="/linein" element={<Start />} />
                 <Route path="/multiroom" element={<Multiroom />} />
                 <Route path="/tracklist" element={<Tracklist />} />

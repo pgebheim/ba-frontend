@@ -5,6 +5,7 @@ import {
   FadersIcon,
   GearIcon,
   GlobeHemisphereWestIcon,
+  MonitorPlayIcon,
   PlaylistIcon,
   SpeakerHifiIcon,
   SpotifyLogoIcon,
@@ -63,6 +64,11 @@ export const SOURCES: SourceItem[] = [
     name: "Airplay",
     icon: <AirplayIcon weight={ICON_WEIGHT} size={ICON_LG} />,
     alias: "shairportsync",
+  },
+  {
+    name: "DLNA",
+    icon: <MonitorPlayIcon weight={ICON_WEIGHT} size={ICON_LG} />,
+    alias: "dlna",
   },
   {
     name: "Multiroom",

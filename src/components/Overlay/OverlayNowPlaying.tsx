@@ -43,7 +43,7 @@ const OverlayNowPlaying = () => {
 
   const image = getImage(current_track);
   const isTuner = ["tuner"].includes(source.uri);
-  const isRenderer = ["bluetooth", "spotify", "shairportsync", "usbdac", "multiroom"].includes(source.uri);
+  const isRenderer = ["bluetooth", "spotify", "shairportsync", "usbdac", "multiroom", "dlna"].includes(source.uri);
   const hasArtist = current_track?.track.artists?.length > 0;
   const hasAlbum = current_track?.track?.albums?.length > 0;
 

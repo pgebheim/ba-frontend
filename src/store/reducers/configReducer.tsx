@@ -73,6 +73,11 @@ const initialState: State = {
       restore_source: false,
     },
     shairportsync: {},
+    dlna: {
+      mpd_host: "127.0.0.1",
+      mpd_port: 6600,
+      restore_previous_source: true,
+    },
     bluetooth: {},
     local: {
       library_path: [],

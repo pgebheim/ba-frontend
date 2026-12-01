@@ -1,12 +1,16 @@
 import { useSelector } from "react-redux";
+import { RootState } from "@/store/reducers";
 
 const SourceDevice = () => {
-  const { source } = useSelector((state: any) => state.source);
-  const source_name = source.state?.name === "none" ? "" : source.state?.name;
+  const { source } = useSelector((state: RootState) => state.source);
 
-  const show = ["spotify", "bluetooth", "shairportsync"].includes(source.uri);
+  if (!source) return null;
 
-  return <span>{show && (source?.state?.connected ? source_name : "No device connected")}</span>;
+  const source_name = source.state?.name === "none" ? "" : (source.state?.name ?? "");
+
+  const show = ["spotify", "bluetooth", "shairportsync", "dlna"].includes(source.uri);
+
+  return <span>{show && (source.state?.connected ? source_name : "No device connected")}</span>;
 };
 
 export default SourceDevice;

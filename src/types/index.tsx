@@ -587,6 +587,12 @@ export interface MultiroomConfig {
   buffer: number;
 }
 
+export interface DlnaConfig {
+  mpd_host: string;
+  mpd_port: number;
+  restore_previous_source: boolean;
+}
+
 export interface MixerConfig {
   output_device: string;
   hw_device: string;
@@ -615,6 +621,7 @@ export interface Config {
   radio: Record<string, never>;
   source: SourceConfig;
   shairportsync: Record<string, never>;
+  dlna: DlnaConfig;
   bluetooth: Record<string, never>;
   local: { library_path: string[] };
   search: Record<string, never>;
